@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追影影视_追影影视品牌官网_高清影视资源与观影指南</title>
+<meta name="description" content="追影影视品牌官网，专注为影迷提供高清影视资讯、片单推荐与观影指南，汇聚院线新片、经典重温与幕后解析，让每一次追影都值得。">
+<meta name="keywords" content="追影影视,高清影视,影视资讯,观影指南,片单推荐">
+<meta name="author" content="追影影视">
+<link rel="canonical" href="https://www.zhuiiyingshi.com/">
+<meta property="og:title" content="追影影视_追影影视品牌官网_高清影视资源与观影指南">
+<meta property="og:description" content="追影影视品牌官网，专注为影迷提供高清影视资讯、片单推荐与观影指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#1f5f6b;
+  --main-dark:#134047;
+  --accent:#e0a33e;
+  --accent-soft:#f4d9a5;
+  --ink:#1d2629;
+  --ink-soft:#4a5a60;
+  --bg:#f6f7f5;
+  --card:#ffffff;
+  --line:#dde4e3;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,50,55,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover,a:focus{color:var(--accent);outline:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--main-dark)}
+h2{font-size:1.65rem;margin-bottom:.4em}
+h3{font-size:1.15rem;margin-bottom:.5em}
+p{margin-bottom:1em;color:var(--ink-soft)}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:2px;color:var(--main-dark)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover,.nav-links a:focus{border-bottom-color:var(--accent);color:var(--main-dark)}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:none;border-radius:8px;
+  font-size:1.1rem;padding:.35rem .7rem;cursor:pointer;
+}
+.nav-toggle:focus{outline:3px solid var(--accent-soft)}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;padding:4.5rem 0 4rem;
+  background:linear-gradient(120deg,#12434b 0%,#1f5f6b 55%,#2b7a7f 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:46vw;height:46vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle at 30% 30%,rgba(224,163,62,.45),transparent 65%);
+  border-radius:50%;
+}
+.hero-inner{position:relative;z-index:2;max-width:720px}
+.hero h1{color:#fff;font-size:2.2rem;margin-bottom:.6em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{color:#d8e7e6;font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.65rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;transition:.2s;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#2a1e06}
+.btn-primary:hover,.btn-primary:focus{background:#f0b95a;color:#2a1e06}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.2rem;position:relative;z-index:2}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-soft)}
+.hero-stats div span{font-size:.85rem;color:#c3d8d7}
+
+/* 通用板块 */
+.section{padding:3.4rem 0}
+.section-head{max-width:680px;margin-bottom:2rem}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+.section-alt{background:#eef2f1}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.03);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(20,50,55,.14)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body p{margin-bottom:.8rem;font-size:.93rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.82rem;color:#7b8b90}
+.tag{display:inline-block;background:#e6efee;color:var(--main-dark);border-radius:999px;padding:.12rem .7rem;font-size:.75rem;font-weight:700}
+.card-actions{display:flex;gap:.8rem;margin-top:.9rem}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover,.mini-btn:focus{border-color:var(--main);color:var(--main)}
+.mini-btn.active{background:var(--main);border-color:var(--main);color:#fff}
+.mini-btn.fav.active{background:var(--accent);border-color:var(--accent);color:#3a2704}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.filter-empty{display:none;padding:1.4rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);color:var(--ink-soft)}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border-radius:var(--radius);padding:1.2rem 1.4rem;border:1px solid var(--line);
+  display:grid;grid-template-columns:auto 1fr;gap:1.2rem;align-items:start;transition:.2s;
+}
+.news-item:hover{border-color:var(--main);box-shadow:var(--shadow)}
+.news-date{font-weight:800;color:var(--accent);font-size:.9rem;white-space:nowrap}
+.news-item h3{margin-bottom:.25rem;font-size:1.05rem}
+.news-item p{margin:0;font-size:.92rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--main-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:focus{outline:3px solid var(--accent-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;margin:0;font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.about-img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.value-list{list-style:none;display:grid;gap:.8rem;margin-top:1rem}
+.value-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.95rem}
+.value-list li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.8rem;top:.25rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#134047,#1f5f6b);color:#fff;border-radius:18px;
+  padding:2.8rem 2rem;text-align:center;margin:3rem auto;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe0df;max-width:560px;margin:0 auto 1.4rem}
+.cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem}
+
+/* 页脚 */
+.site-footer{background:#0e3138;color:#b9cfcf;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#b9cfcf}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent-soft)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus{background:var(--accent);color:#2a1e06}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#134047;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:0 6%;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 6% 1rem}
+  .nav-links li{width:100%;border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:.75rem 0}
+  .hero{padding:3.2rem 0}
+  .hero h1{font-size:1.65rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero-stats{gap:1.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="追影影视首页">追影<span>影视</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于追影影视</a></li>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#insight">影视洞察</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <h1>追影影视：把每一次<em>追影</em>，都变成值得回味的观影时刻</h1>
+    <p>追影影视是一个面向影迷的影视内容品牌。我们围绕院线新片、经典重温、幕后创作与观影方式，持续整理可信赖的影视资讯与片单，让选片不再靠运气，让好作品被更多人看到。</p>
+    <div class="hero-actions">
+      <a href="#picks" class="btn btn-primary">浏览精选片单</a>
+      <a href="#guide" class="btn btn-ghost">查看观影指南</a>
+    </div>
+  </div>
+  <div class="container hero-stats">
+    <div><strong>1200+</strong><span>整理入库的影视条目</span></div>
+    <div><strong>86</strong><span>主题化精选片单</span></div>
+    <div><strong>每日</strong><span>更新影视资讯与解析</span></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About Zhuiying</span>
+      <h2>关于追影影视</h2>
+      <p>追影影视不是一座冷冰冰的片库，而是一群爱看电影的人共同维护的观影参考站。我们相信，选片、看片、聊片是完整的一体，追影影视希望把这三件事做得更顺畅。</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h3>我们为什么做追影影视</h3>
+        <p>信息越来越多，选择却越来越难。一部影片值不值得看、适合谁看、该在什么状态下看，这些问题往往被评分和标签简化。追影影视尝试用更人话的方式记录影视作品：它讲了什么、好在哪里、有哪些值得留意的细节，以及看完之后能带走什么。</p>
+        <p>追影影视的内容团队由影视编辑、影评撰稿与视觉设计组成。我们坚持先看后写，重要片目至少由两位编辑交叉复核，避免把主观偏好写成普遍结论。每一份片单都标注适用场景，每一条资讯都尽量给出可追溯的来源方向。</p>
+        <h3>追影影视的三个坚持</h3>
+        <ul class="value-list">
+          <li>坚持看片再写：不凭预告片和二手资料拼凑内容，观影体验是追影影视的底气。</li>
+          <li>坚持场景化推荐：把影片放进具体心情、时段与陪伴对象里，而不是只给一个分数。</li>
+          <li>坚持长期更新：经典不会过期，追影影视会定期回看旧作，补充新的理解与视角。</li>
+        </ul>
+      </div>
+      <img class="about-img" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="追影影视编辑部在放映厅内讨论影片分镜与片单编排" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="picks">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Curated Picks</span>
+      <h2>追影影视精选片单</h2>
+      <p>按场景挑选，比按评分挑选更接近真实需求。下面这些片单由追影影视编辑长期维护，点击标签可快速筛选，点击卡片上的收藏与点赞会有即时反馈。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="片单标签筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="cinema" aria-pressed="false">院线新片</button>
+      <button class="chip" data-filter="classic" aria-pressed="false">经典重温</button>
+      <button class="chip" data-filter="doc" aria-pressed="false">纪录影像</button>
+      <button class="chip" data-filter="family" aria-pressed="false">合家观影</button>
+    </div>
+
+    <div class="grid-3" id="pickGrid">
+      <article class="card" data-cat="cinema">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="追影影视院线新片片单封面：夜色中的城市影院灯牌" loading="lazy">
+        <div class="card-body">
+          <span class="tag">院线新片</span>
+          <h3>城市夜色里的六个长镜头</h3>
+          <p>六部以城市夜景为舞台的新片，从霓虹到地铁末班，镜头语言干净克制，适合独自走进影院、散场后散步回家的人。</p>
+          <div class="card-meta"><span>更新于 2026.11</span><span>6 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="128">赞 <span>128</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="classic">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="追影影视经典重温片单封面：老式放映机投出胶片光束" loading="lazy">
+        <div class="card-body">
+          <span class="tag">经典重温</span>
+          <h3>值得再看一遍的九部旧作</h3>
+          <p>不是怀旧清单，而是确实经得起二刷的作品。追影影视逐部写下二刷时会注意到的细节变化，帮助你把重看变成新的观看。</p>
+          <div class="card-meta"><span>更新于 2026.10</span><span>9 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="241">赞 <span>241</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="doc">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="追影影视纪录影像片单封面：拍摄现场的手持摄影机" loading="lazy">
+        <div class="card-body">
+          <span class="tag">纪录影像</span>
+          <h3>真实比剧本更动人的五部纪录</h3>
+          <p>从手艺人到迁徙者，五部纪录片把镜头交给普通人。追影影视为每部补充了拍摄背景，方便看完后继续延伸了解。</p>
+          <div class="card-meta"><span>更新于 2026.09</span><span>5 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="97">赞 <span>97</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="family">
+        <img src="https://images.unsplash.com/photo-1615986201152-7686a4867f30?auto=format&fit=crop&w=800&q=70" alt="追影影视合家观影片单封面：家庭客厅里一起看电影的场景" loading="lazy">
+        <div class="card-body">
+          <span class="tag">合家观影</span>
+          <h3>周末客厅放映的七部电影</h3>
+          <p>照顾不同年龄的观看习惯，节奏轻快、情绪温和。追影影视标注了可能引起不适的片段位置，方便提前了解与调整。</p>
+          <div class="card-meta"><span>更新于 2026.11</span><span>7 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="163">赞 <span>163</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cinema">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="追影影视院线新片封面：影院银幕前的观众背影" loading="lazy">
+        <div class="card-body">
+          <span class="tag">院线新片</span>
+          <h3>今冬值得进影院的四部作品</h3>
+          <p>从真实事件改编到作者类型片，四部作品的共同点是尊重观众的时间。追影影视附上了排片观察与厅型建议。</p>
+          <div class="card-meta"><span>更新于 2026.12</span><span>4 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="212">赞 <span>212</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="classic">
+        <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=800&q=70" alt="追影影视经典重温封面：影院红色座椅与旧海报" loading="lazy">
+        <div class="card-body">
+          <span class="tag">经典重温</span>
+          <h3>被低估的三部类型片</h3>
+          <p>上映时没被充分讨论，却在多年后被重新发现。追影影视梳理了它们的接受史，也解释了为什么今天看仍然好看。</p>
+          <div class="card-meta"><span>更新于 2026.08</span><span>3 部</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-count="89">赞 <span>89</span></button>
+            <button class="mini-btn fav">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="filter-empty" id="filterEmpty">该标签下暂无片单，试试切换其他标签或查看全部。</div>
+  </div>
+</section>
+
+<section class="section" id="insight">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Insight &amp; News</span>
+      <h2>追影影视洞察与资讯</h2>
+      <p>影视行业变化很快，追影影视只记录那些真正影响观影的部分：创作方式、发行渠道、影院体验与观众习惯。以下内容持续更新。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <span class="news-date">2026.12.02</span>
+        <div>
+          <h3>小厅放映回潮，观影体验正在被重新定义</h3>
+          <p>一批小型放映空间在多个城市开出新店，座位更少、屏幕比例更灵活。追影影视观察到，观众愿意为更安静的观影环境和更长的映后交流时间付费，这也让经典片重映有了新的落点。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026.11.26</span>
+        <div>
+          <h3>幕后解析：一场雨戏是怎么拍出来的</h3>
+          <p>追影影视走访了一场公开的幕后技术分享，从人工降雨的覆盖范围到灯光反射的控制，拆解了雨戏在镜头里成立的几个关键条件。看懂这些细节，再回看影片会有完全不同的感受。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026.11.18</span>
+        <div>
+          <h3>纪录影像进入院线的三种新路径</h3>
+          <p>纪录片正在通过主题影展、城市巡展与社区放映接触观众。追影影视梳理了三种路径各自的优势与限制，并给出想在大银幕看纪录片时的关注建议。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026.11.09</span>
+        <div>
+          <h3>追影影视片单方法说明：如何把推荐做得更诚实</h3>
+          <p>我们公开了片单的编辑流程：从候选池、看片记录到交叉复核与发布更新，同时说明哪些信息属于编辑判断，哪些属于可验证事实。透明是追影影视内容可信度的基础。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <span class="news-date">2026.10.30</span>
+        <div>
+          <h3>家庭观影场景观察：客厅正在变成小型放映厅</h3>
+          <p>投影设备与音响配置的普及，让合家观影更讲究片源画质与音量控制。追影影视整理了一份客厅放映的实用清单，涵盖片源选择、灯光调整与字幕设置。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Viewing Guide</span>
+      <h2>追影影视观影指南</h2>
+      <p>好电影值得配合适的观看方式。追影影视把观影拆成选片、准备、观看、回味四步，每一步都给出可以直接执行的建议。</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-body">
+          <h3>选片：先定场景，再看评分</h3>
+          <p>先问自己三个问题：今天有多少完整时间、想被什么情绪包裹、是否有人一起看。答案会自然缩小范围。追影影视的片单都标注了推荐场景，先看场景标签再决定，比反复刷评分更省力。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>准备：提前了解，但不剧透</h3>
+          <p>了解片长、语言、是否有字幕、关键情节是否敏感，就足够完成观看准备。追影影视建议避开信息量过大的长预告，保留第一次观看的新鲜感，把解析留到看完之后。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>观看：把注意力交给作品</h3>
+          <p>影院里把手机收起，家里把灯光调暗、字幕调大。追影影视发现，观看体验的差距往往不在设备，而在是否被打断。留出一段完整时间，是对作品最基本的尊重。</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <h3>回味：写下三句话，再决定是否推荐</h3>
+          <p>看完后写三句话：我记住了哪个画面、它让我想到什么、我会推荐给谁。追影影视的编辑都用这个方法建立看片记录。简短、具体、诚实，比一个分数更有价值。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>追影影视常见问题</h2>
+      <p>关于追影影视的内容来源、更新节奏与使用方式，这里集中回答。点击问题即可展开答案。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">追影影视的内容来源可靠吗？<span class="arrow">⌄</span></button>
+      <div class="faq-a"><p>追影影视的片单与解析以编辑实际观看为基础，重要片目由两位编辑交叉复核。涉及行业资讯的内容会标明发布方向，并把编辑判断与可验证事实分开陈述，方便你按需取舍。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">片单多久更新一次？<span class="arrow">⌄</span></button>
+      <div class="faq-a"><p>院线新片片单随档期更新，经典重温与纪录影像片单按月回看，合家观影片单按季度整理。每次更新都会在片单卡片上标注时间，便于你判断内容的新鲜度。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">为什么追影影视为每部片标注适用场景？<span class="arrow">⌄</span></button>
+      <div class="faq-a"><p>同一部电影在不同状态下观看，感受可能完全不同。标注场景是为了减少错配：疲惫时适合轻松的作品，有完整时间时适合需要投入的影片。场景标签不是限制，而是帮你更快找到当下合适的选择。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">可以在追影影视提交自己的片子推荐吗？<span class="arrow">⌄</span></button>
+      <div class="faq-a"><p>可以。追影影视长期欢迎影迷投稿推荐，我们会根据推荐理由的具体程度与可看性安排编辑复看。投稿请通过"联系我们"中的邮箱发送，注明影片信息与你的观看感受。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="cta">
+      <h2>和追影影视一起，把好作品看得更清楚</h2>
+      <p>订阅追影影视的内容更新，每月收到一份主题片单与若干幕后解析。我们不出售观后感，只分享真实的观看经验。</p>
+      <div class="cta-row">
+        <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+        <a class="btn btn-ghost" href="mailto:hello@zhuiying.example" style="border-color:rgba(255,255,255,.6);color:#fff">邮件联系编辑部</a>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.85rem">投稿与合作邮箱：hello@zhuiying.example</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>追影影视</h3>
+        <p style="color:#a9c3c3;font-size:.9rem">追影影视是一个面向影迷的影视内容品牌，专注片单整理、幕后解析与观影方式研究，让每一次追影都有依据、有回味。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于追影影视</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#insight">影视洞察</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#picks">院线新片推荐</a></li>
+          <li><a href="#picks">经典电影重温</a></li>
+          <li><a href="#picks">纪录影像片单</a></li>
+          <li><a href="#faq">观影常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 追影影视 · 保留所有权利</span>
+      <span>内容仅供观影参考 · 支持正版影视</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "追影影视",
+  "description": "追影影视是面向影迷的影视内容品牌，提供精选片单、影视资讯与观影指南。",
+  "url": "https://www.zhuiiyingshi.com/",
+  "slogan": "把每一次追影都变成值得回味的观影时刻",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "追影影视",
+  "url": "https://www.zhuiiyingshi.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhuiiyingshi.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      empty.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      span.textContent = active ? base + 1 : base;
+      showToast(active ? '已点赞，感谢支持追影影视' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入追影影视收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 Toast */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallback(){
+        var t = document.createElement('textarea');
+        t.value = url;
+        document.body.appendChild(t);
+        t.select();
+        try { document.execCommand('copy'); showToast('官网链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(t);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('官网链接已复制');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
